@@ -1,3 +1,5 @@
+UPDATE : successfully hosted app: URL is https://evening-garden-12550.herokuapp.com/
+
 Since the web app could not be hosted on the server continously, we could not deploy the Angular app on a server.
 The front end code should be cloned from https://github.com/csangeetha/CS5200-frontend.
 Step 1: After git clone, move into the project directory and run npm install.
