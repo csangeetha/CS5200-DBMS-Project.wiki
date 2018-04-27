@@ -57,7 +57,7 @@ A user views all domain objects related to the user:
 
       b.Login credential: charlie/ charlie
 
-      c.Role: Chef
+      c.Role: owner
 
       d.Select the restaurant they are associated with
 
@@ -71,9 +71,9 @@ A user views all other users related to the user:
 
       a.Go to home page
 
-      b.Login credential: charlie/charlie
+      b.Login credential: bob/bob
 
-      c.Role: Chef
+      c.Role: chef
 
       d.Select 'Home' which displays the list of users following the chef
 
@@ -99,7 +99,7 @@ A domain object related to another domain object:
 
       a.Go to home page
 
-      b.Login credential: charlie/ charlie
+      b.Login credential: bob/ bob
 
       c.Role: Chef
 
