@@ -163,27 +163,47 @@ An admin removes a user
 
       e.Click on delete user
 
-Use Case 12 :
+Use Case 12:
 
-a. Go to Login page
-b. Login credential : bob/bob
-c. Role : Chef
-d. Click on 'Welcome, Bob' which displays the users profile
-e. Update Details to change Bob's info
-f. Update Address to change Bob's address
-g. Update Phone to change Bob's phone
+User Profile page
 
-Use Case 13 : 
-a. Go to Login page
-b. Login credential : admin/admin
-c. Role : admin
-d. Click on 'Orders' which displays all the orders in the database.
-e. Update order details by clicking on 'Update Order' button
-f. Delete order details by clicking on 'Delete Order' button
-g. Write Review for the order by clicking on 'Write Review' button and check the new review in the 'Reviews' tab
-h. Click on 'Reviews' which displays all the reviews in the database
-i. Update Review details by clicking on 'Update Review' button.
-j. Delete Review by clicking on 'Delete Review' Button.
+      a. Go to Login page
+
+      b. Login credential : bob/bob
+      
+      c. Role : Chef
+
+      d. Click on 'Welcome, Bob' which displays the users profile
+
+      e. Update Details to change Bob's info
+ 
+      f. Update Address to change Bob's address
+
+      g. Update Phone to change Bob's phone
+
+Use Case 13:
+
+Domain and Admin interaction 
+ 
+      a. Go to Login page
+
+      b. Login credential : admin/admin
+
+      c. Role : admin
+
+      d. Click on 'Orders' which displays all the orders in the database.
+
+      e. Update order details by clicking on 'Update Order' button
+
+      f. Delete order details by clicking on 'Delete Order' button
+  
+      g. Write Review for the order by clicking on 'Write Review' button and check the new review in the 'Reviews' tab
+   
+      h. Click on 'Reviews' which displays all the reviews in the database
+
+      i. Update Review details by clicking on 'Update Review' button.
+
+      j. Delete Review by clicking on 'Delete Review' Button.
 
 
 
